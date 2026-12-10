@@ -1,0 +1,11 @@
+/vendor/
+/.env
+/database/*.sqlite*
+/bootstrap/cache/*.php
+/storage/**/*.pdf
+/storage/**/*.log
+/storage/framework/views/*.php
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitkeep

@@ -1,0 +1,5 @@
+#!/usr/bin/env php
+<?php
+// Terminaldan migratsiya va boshqa Artisan buyruqlarini ishga tushiramiz.
+require __DIR__.'/vendor/autoload.php';
+exit((require __DIR__.'/bootstrap/app.php')->handleCommand(new Symfony\Component\Console\Input\ArgvInput()));
