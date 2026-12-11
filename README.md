@@ -96,3 +96,15 @@ ORDER BY sent_at DESC;
 ~~~
 
 Bitta HR manzili bir nechta vakansiyaga tegishli bo‘lsa ham joriy versiya shu emailga faqat bir marta yozadi. Kelajakda bitta kontaktga alohida vakansiyalar bo‘yicha yozish yoki suhbat va javoblar tarixini yuritish kerak bo‘lsa, contacts, applications va application_events jadvallariga ajratish mumkin.
+
+
+## 7. SMTP ulanishini tekshirish
+
+Yuborishda review holati chiqsa, loyiha papkasida quyidagi buyruqlarni bajaring.
+
+~~~powershell
+php artisan config:clear
+php check-mail.php
+~~~
+
+check-mail.php yuboruvchi manzili va xat shablonini tekshiradi, SMTP serveriga ulanib autentifikatsiya qiladi. Haqiqiy email yubormaydi. Natijada OK yoki xato matni chiqadi. Skript shu muhitda PHP yo‘qligi sabab bajarib tekshirilmagan. OK chiqishi qabul qiluvchi manzil va PDF bilan haqiqiy yuborish muvaffaqiyatini kafolatlamaydi.
